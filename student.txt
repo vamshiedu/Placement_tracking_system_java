@@ -1,0 +1,5 @@
+vamshi|123|01|CSE|9.0|0|Amazon|24,00,000|good|
+ramesh|124|01|CSE|9.0|0|Amazon|24,00,000|good|
+dhatri|145|01|CSE|8.9|0|Flipcart|19,00,000|good coder|
+rahul|154|01|CSE|6.7|2|Amazon|24,00,000||
+999|999|999|999|999|999|999|999|999|
